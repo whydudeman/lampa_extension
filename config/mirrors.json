@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-11-27T13:27:36.348Z",
+  "updatedAt": "2026-11-28T12:41:08.963Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,14 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "cinejoy": {
-      "name": "Cinejoy",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://cinejoy.pk"
       ]
     },
     "7movies": {
@@ -28,12 +20,12 @@
         "https://7shows.st"
       ]
     },
-    "cinecat": {
-      "name": "Cinecat",
+    "catflix": {
+      "name": "Catflix",
       "section": "Stream Aggregators",
       "starred": true,
       "hosts": [
-        "https://cinecat.eu",
+        "https://catflix.mov",
         "https://beta.cinecat.eu"
       ]
     },
@@ -116,7 +108,8 @@
       "section": "Stream Aggregators",
       "starred": true,
       "hosts": [
-        "https://www.movy.sx"
+        "https://www.movy.sx",
+        "http://www.racz.to"
       ]
     },
     "moanatv": {
@@ -297,6 +290,14 @@
         "https://moviebite.org"
       ]
     },
+    "thugtv": {
+      "name": "ThugTV",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://thugtv.st"
+      ]
+    },
     "svstream": {
       "name": "SvStream",
       "section": "Stream Aggregators",
@@ -323,6 +324,15 @@
         "https://cinema.army"
       ]
     },
+    "taroflix": {
+      "name": "TaroFlix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://taroflix.net",
+        "https://cinetaro.to"
+      ]
+    },
     "zenox": {
       "name": "Zenox",
       "section": "Stream Aggregators",
@@ -345,14 +355,6 @@
       "starred": false,
       "hosts": [
         "https://4movie.in"
-      ]
-    },
-    "thugtv": {
-      "name": "ThugTV",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://thugtv.st"
       ]
     },
     "freekz": {
@@ -431,13 +433,12 @@
         "https://driftly.live"
       ]
     },
-    "taroflix": {
-      "name": "TaroFlix",
+    "plyx": {
+      "name": "Plyx",
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://taroflix.net",
-        "https://cinetaro.to"
+        "https://plyx.cc"
       ]
     },
     "vaultplayer": {
@@ -520,15 +521,6 @@
         "https://3eyedraven.watch"
       ]
     },
-    "cinemove": {
-      "name": "Cinemove",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://cinemove.cc",
-        "https://cinex.lol"
-      ]
-    },
     "mapple": {
       "name": "Mapple",
       "section": "Stream Aggregators",
@@ -571,6 +563,14 @@
         "https://zoryva.me"
       ]
     },
+    "framextv": {
+      "name": "frameXTV",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://framextv.cc"
+      ]
+    },
     "netplay": {
       "name": "NetPlay",
       "section": "Stream Aggregators",
@@ -602,14 +602,6 @@
       "starred": false,
       "hosts": [
         "https://youplex.site"
-      ]
-    },
-    "framextv": {
-      "name": "frameXTV",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://framextv.cc"
       ]
     },
     "allaboutmovies": {
