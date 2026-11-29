@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-11-28T12:41:08.963Z",
+  "updatedAt": "2026-11-29T12:55:59.230Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -10,23 +10,12 @@
         "https://7plus.com.au"
       ]
     },
-    "7movies": {
-      "name": "7Movies",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://7movies.ws",
-        "https://7movies.ac",
-        "https://7shows.st"
-      ]
-    },
     "catflix": {
       "name": "Catflix",
       "section": "Stream Aggregators",
       "starred": true,
       "hosts": [
-        "https://catflix.mov",
-        "https://beta.cinecat.eu"
+        "https://catflix.mov"
       ]
     },
     "popcornmovies": {
@@ -103,6 +92,14 @@
         "https://www.flikhub.net"
       ]
     },
+    "cinejoy": {
+      "name": "Cinejoy",
+      "section": "Stream Aggregators",
+      "starred": true,
+      "hosts": [
+        "https://cinejoy.pk"
+      ]
+    },
     "movy": {
       "name": "Movy",
       "section": "Stream Aggregators",
@@ -112,12 +109,22 @@
         "http://www.racz.to"
       ]
     },
-    "moanatv": {
-      "name": "moanatv.",
+    "vumeto": {
+      "name": "Vumeto",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://lfmx.app"
+        "https://vumeto.live"
+      ]
+    },
+    "7movies": {
+      "name": "7Movies",
+      "section": "Stream Aggregators",
+      "starred": true,
+      "hosts": [
+        "https://7movies.ws",
+        "https://7movies.ac",
+        "https://7shows.st"
       ]
     },
     "reelix": {
@@ -179,14 +186,6 @@
         "https://dulo.mov"
       ]
     },
-    "vumeto": {
-      "name": "Vumeto",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://vumeto.live"
-      ]
-    },
     "spacedom": {
       "name": "Spacedom",
       "section": "Stream Aggregators",
@@ -224,6 +223,14 @@
         "https://way2movies.live"
       ]
     },
+    "moanatv": {
+      "name": "moanatv.",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://lfmx.app"
+      ]
+    },
     "lightflix": {
       "name": "Lightflix",
       "section": "Stream Aggregators",
@@ -248,6 +255,14 @@
       "hosts": [
         "https://m-zone.cc",
         "https://m-zone.org"
+      ]
+    },
+    "thugtv": {
+      "name": "ThugTV",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://thugtv.st"
       ]
     },
     "sleepy": {
@@ -288,14 +303,6 @@
       "starred": false,
       "hosts": [
         "https://moviebite.org"
-      ]
-    },
-    "thugtv": {
-      "name": "ThugTV",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://thugtv.st"
       ]
     },
     "svstream": {
