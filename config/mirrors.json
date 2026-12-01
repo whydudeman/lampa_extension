@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-11-30T14:53:13.286Z",
+  "updatedAt": "2026-12-01T22:12:44.690Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,15 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "popcornmovies": {
-      "name": "PopcornMovies",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://popcornmovies.st",
-        "https://bingebox.ac"
       ]
     },
     "atlantic": {
@@ -127,17 +118,13 @@
         "https://catflix.mov"
       ]
     },
-    "rive": {
-      "name": "Rive",
+    "popcornmovies": {
+      "name": "PopcornMovies",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://www.rivestream.app",
-        "https://rivestream.st",
-        "https://rivestream.pro",
-        "https://rivestream.cz",
-        "https://watch.corsflix.net",
-        "https://watch.corsflix.dpdns.org"
+        "https://popcornmovies.st",
+        "https://bingebox.ac"
       ]
     },
     "meowtv": {
@@ -232,6 +219,27 @@
         "https://coreflix.tv"
       ]
     },
+    "rive": {
+      "name": "Rive",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://www.rivestream.app",
+        "https://rivestream.st",
+        "https://rivestream.pro",
+        "https://rivestream.cz",
+        "https://watch.corsflix.net",
+        "https://watch.corsflix.dpdns.org"
+      ]
+    },
+    "sleepy": {
+      "name": "Sleepy",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://sleepy.lat"
+      ]
+    },
     "lightflix": {
       "name": "Lightflix",
       "section": "Stream Aggregators",
@@ -264,14 +272,6 @@
       "starred": false,
       "hosts": [
         "https://thugtv.st"
-      ]
-    },
-    "sleepy": {
-      "name": "Sleepy",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://sleepy.lat"
       ]
     },
     "reeflix": {
@@ -682,6 +682,14 @@
         "https://fli.cx"
       ]
     },
+    "lemovie": {
+      "name": "LE MOVIE",
+      "section": "Dedicated-Server",
+      "starred": false,
+      "hosts": [
+        "https://lemovie.site"
+      ]
+    },
     "nepu": {
       "name": "NEPU",
       "section": "Dedicated-Server",
@@ -692,12 +700,13 @@
         "https://nepu.app"
       ]
     },
-    "lemovie": {
-      "name": "LE MOVIE",
+    "ee3": {
+      "name": "EE3",
       "section": "Dedicated-Server",
       "starred": false,
       "hosts": [
-        "https://lemovie.site"
+        "https://ee3.me",
+        "https://rips.cc"
       ]
     },
     "pressplay": {
