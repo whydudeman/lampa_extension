@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-01T22:12:44.690Z",
+  "updatedAt": "2026-12-03T03:25:12.137Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,24 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "atlantic": {
-      "name": "Atlantic",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://atlantic.bz",
-        "https://fprime.at"
-      ]
-    },
-    "shuttletv": {
-      "name": "ShuttleTV",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://shuttletv.pk",
-        "https://shuttletv.me"
       ]
     },
     "sweetfox": {
@@ -61,7 +43,8 @@
       "starred": true,
       "hosts": [
         "https://vivarium.st",
-        "https://vivarium.cx"
+        "https://vivarium.cx",
+        "https://sinya.st"
       ]
     },
     "arrowtv": {
@@ -124,16 +107,25 @@
       "starred": true,
       "hosts": [
         "https://popcornmovies.st",
-        "https://bingebox.ac"
+        "https://bingebox.st"
       ]
     },
-    "meowtv": {
-      "name": "MeowTV",
+    "atlantic": {
+      "name": "Atlantic",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://meowtv.ru",
-        "https://flickystream.mov"
+        "https://atlantic.bz",
+        "https://fprime.at"
+      ]
+    },
+    "shuttletv": {
+      "name": "ShuttleTV",
+      "section": "Stream Aggregators",
+      "starred": true,
+      "hosts": [
+        "https://shuttletv.pk",
+        "https://shuttletv.me"
       ]
     },
     "flixer": {
@@ -206,7 +198,7 @@
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://lfmx.app",
+        "https://moanatv.lfmx.app",
         "https://moanatv.live"
       ]
     },
@@ -238,6 +230,15 @@
       "starred": false,
       "hosts": [
         "https://sleepy.lat"
+      ]
+    },
+    "meowtv": {
+      "name": "MeowTV",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://meowtv.ru",
+        "https://flickystream.mov"
       ]
     },
     "lightflix": {
@@ -341,6 +342,14 @@
         "https://cinetaro.to"
       ]
     },
+    "daoban": {
+      "name": "Daoban",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://daoban.lol"
+      ]
+    },
     "plyx": {
       "name": "Plyx",
       "section": "Stream Aggregators",
@@ -373,6 +382,14 @@
         "https://4movie.in"
       ]
     },
+    "shrooms": {
+      "name": "Shrooms",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://shrooms.llc"
+      ]
+    },
     "freekz": {
       "name": "Freekz",
       "section": "Stream Aggregators",
@@ -403,7 +420,7 @@
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://greyboxtv.duckdns.org"
+        "https://www.greyboxtv.stream"
       ]
     },
     "bowd": {
@@ -521,12 +538,12 @@
         "https://cinebros.net"
       ]
     },
-    "3eyedraven": {
-      "name": "3eyedraven",
+    "subzero": {
+      "name": "SubZero",
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://3eyedraven.watch"
+        "https://subzero.pw"
       ]
     },
     "mapple": {
@@ -535,6 +552,14 @@
       "starred": false,
       "hosts": [
         "https://mapple.fun"
+      ]
+    },
+    "3eyedraven": {
+      "name": "3eyedraven",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://3eyedraven.watch"
       ]
     },
     "movienerds": {
@@ -576,7 +601,7 @@
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://framextv.cc"
+        "https://framextv.fun"
       ]
     },
     "netplay": {
@@ -1018,6 +1043,14 @@
       "starred": false,
       "hosts": [
         "https://cineshine.org"
+      ]
+    },
+    "vylatube": {
+      "name": "VylaTube",
+      "section": "Multi-Server",
+      "starred": false,
+      "hosts": [
+        "https://yt.vyla.cc"
       ]
     },
     "cinewave": {
