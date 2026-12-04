@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-03T03:25:12.137Z",
+  "updatedAt": "2026-12-04T04:57:10.959Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,16 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "sweetfox": {
-      "name": "SweetFox",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://sweetfox.st",
-        "http://sweetfox.app",
-        "https://111flix.net"
       ]
     },
     "flystream": {
@@ -128,14 +118,14 @@
         "https://shuttletv.me"
       ]
     },
-    "flixer": {
-      "name": "Flixer",
+    "sweetfox": {
+      "name": "SweetFox",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://flixer.gd",
-        "https://flixer.cx",
-        "https://hexa.su"
+        "https://sweetfox.st",
+        "http://sweetfox.app",
+        "https://111flix.net"
       ]
     },
     "ghostflix": {
@@ -241,6 +231,16 @@
         "https://flickystream.mov"
       ]
     },
+    "flixer": {
+      "name": "Flixer",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://flixer.gd",
+        "https://flixer.cx",
+        "https://hexa.su"
+      ]
+    },
     "lightflix": {
       "name": "Lightflix",
       "section": "Stream Aggregators",
@@ -255,7 +255,8 @@
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://bingr.st"
+        "https://bingr.st",
+        "https://snugtv.one"
       ]
     },
     "mzone": {
