@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-05T12:54:43.614Z",
+  "updatedAt": "2026-12-06T12:51:37.874Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,14 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "cinelite": {
-      "name": "CineLite",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://cinelite.st"
       ]
     },
     "vivarium": {
@@ -128,12 +120,12 @@
         "https://flystream.pk"
       ]
     },
-    "dulo": {
-      "name": "dulo",
+    "cinelite": {
+      "name": "CineLite",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://dulo.mov"
+        "https://cinelite.st"
       ]
     },
     "spacedom": {
@@ -241,6 +233,14 @@
         "https://redflix.ac"
       ]
     },
+    "dulo": {
+      "name": "dulo",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://dulo.mov"
+      ]
+    },
     "lightflix": {
       "name": "Lightflix",
       "section": "Stream Aggregators",
@@ -334,6 +334,14 @@
         "https://cinema.army"
       ]
     },
+    "rivo": {
+      "name": "RIVO",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://rivo.st"
+      ]
+    },
     "taroflix": {
       "name": "TaroFlix",
       "section": "Stream Aggregators",
@@ -414,14 +422,6 @@
       "starred": false,
       "hosts": [
         "https://watched.cx"
-      ]
-    },
-    "rivo": {
-      "name": "RIVO",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://rivo.st"
       ]
     },
     "greybox": {
@@ -605,6 +605,14 @@
         "https://framextv.fun"
       ]
     },
+    "nocturne": {
+      "name": "Nocturne",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://nocturne.rip"
+      ]
+    },
     "netplay": {
       "name": "NetPlay",
       "section": "Stream Aggregators",
@@ -716,6 +724,14 @@
         "https://lemovie.site"
       ]
     },
+    "bikiniflix": {
+      "name": "Bikiniflix",
+      "section": "Dedicated-Server",
+      "starred": false,
+      "hosts": [
+        "https://bikiniflix.xyz"
+      ]
+    },
     "nepu": {
       "name": "NEPU",
       "section": "Dedicated-Server",
@@ -733,14 +749,6 @@
       "hosts": [
         "https://ee3.me",
         "https://rips.cc"
-      ]
-    },
-    "bikiniflix": {
-      "name": "Bikiniflix",
-      "section": "Dedicated-Server",
-      "starred": false,
-      "hosts": [
-        "https://bikiniflix.xyz"
       ]
     },
     "pressplay": {
@@ -773,6 +781,14 @@
       "starred": false,
       "hosts": [
         "https://www.showbox.media"
+      ]
+    },
+    "azmovies": {
+      "name": "AZMovies",
+      "section": "Dedicated-Server",
+      "starred": false,
+      "hosts": [
+        "https://azmovies.to"
       ]
     },
     "flixtrz": {
@@ -821,14 +837,6 @@
       "starred": false,
       "hosts": [
         "https://onionplay.ae"
-      ]
-    },
-    "azmovies": {
-      "name": "AZMovies",
-      "section": "Dedicated-Server",
-      "starred": false,
-      "hosts": [
-        "https://azmovies.to"
       ]
     },
     "m4uhd": {
