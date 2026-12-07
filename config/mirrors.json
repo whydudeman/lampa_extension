@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-06T12:51:37.874Z",
+  "updatedAt": "2026-12-07T14:39:34.475Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,16 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "vivarium": {
-      "name": "Vivarium",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://vivarium.st",
-        "https://vivarium.cx",
-        "https://sinya.st"
       ]
     },
     "arrowtv": {
@@ -128,12 +118,14 @@
         "https://cinelite.st"
       ]
     },
-    "spacedom": {
-      "name": "Spacedom",
+    "vivarium": {
+      "name": "Vivarium",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://spacedom.live"
+        "https://vivarium.st",
+        "https://vivarium.cx",
+        "https://sinya.st"
       ]
     },
     "bingebang": {
@@ -239,6 +231,14 @@
       "starred": false,
       "hosts": [
         "https://dulo.mov"
+      ]
+    },
+    "spacedom": {
+      "name": "Spacedom",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://spacedom.live"
       ]
     },
     "lightflix": {
