@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-07T14:39:34.475Z",
+  "updatedAt": "2026-12-08T15:09:20.173Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,17 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "arrowtv": {
-      "name": "ArrowTV",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://arrowtv.net",
-        "https://arrowtv.st",
-        "https://www.cinezo.st",
-        "https://www.flikhub.net"
       ]
     },
     "cinejoy": {
@@ -51,8 +40,7 @@
       "section": "Stream Aggregators",
       "starred": true,
       "hosts": [
-        "https://7movies.ws",
-        "https://7movies.ac",
+        "https://7movies.mn",
         "https://7shows.st"
       ]
     },
@@ -128,12 +116,15 @@
         "https://sinya.st"
       ]
     },
-    "bingebang": {
-      "name": "BingeBang",
+    "arrowtv": {
+      "name": "ArrowTV",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://bingebang.sx"
+        "https://arrowtv.net",
+        "https://arrowtv.st",
+        "https://www.cinezo.st",
+        "https://www.flikhub.net"
       ]
     },
     "chillflix": {
@@ -211,8 +202,15 @@
       "starred": false,
       "hosts": [
         "https://flixer.gd",
-        "https://flixer.cx",
         "https://hexa.su"
+      ]
+    },
+    "nexa": {
+      "name": "Nexa",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://nexa.mov"
       ]
     },
     "ghostflix": {
@@ -239,6 +237,14 @@
       "starred": false,
       "hosts": [
         "https://spacedom.live"
+      ]
+    },
+    "bingebang": {
+      "name": "BingeBang",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://bingebang.sx"
       ]
     },
     "lightflix": {
@@ -326,6 +332,14 @@
         "https://moonflix.website"
       ]
     },
+    "daoban": {
+      "name": "Daoban",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://daoban.lol"
+      ]
+    },
     "cinemabz": {
       "name": "Cinema (BZ)",
       "section": "Stream Aggregators",
@@ -349,14 +363,6 @@
       "hosts": [
         "https://taroflix.net",
         "https://cinetaro.to"
-      ]
-    },
-    "daoban": {
-      "name": "Daoban",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://daoban.lol"
       ]
     },
     "plyx": {
@@ -383,14 +389,6 @@
         "https://zenox.lol"
       ]
     },
-    "nexa": {
-      "name": "Nexa",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://nexa.mov"
-      ]
-    },
     "4movie": {
       "name": "4Movie",
       "section": "Stream Aggregators",
@@ -407,12 +405,11 @@
         "https://shrooms.llc"
       ]
     },
-    "freekz": {
-      "name": "Freekz",
+    "zxcstream": {
+      "name": "ZXCSTREAM",
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://freekz.to",
         "https://zxcstream.com"
       ]
     },
@@ -619,7 +616,7 @@
       "starred": false,
       "hosts": [
         "https://netplayz.icu",
-        "https://cinelove.live"
+        "https://cinelove.top"
       ]
     },
     "kofi": {
@@ -644,14 +641,6 @@
       "starred": false,
       "hosts": [
         "https://youplex.site"
-      ]
-    },
-    "allaboutmovies": {
-      "name": "All About Movies",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://allaboutmovies.pages.dev"
       ]
     },
     "basement": {
