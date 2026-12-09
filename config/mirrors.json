@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-08T15:09:20.173Z",
+  "updatedAt": "2026-12-09T17:36:48.172Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,14 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "cinejoy": {
-      "name": "Cinejoy",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://cinejoy.pk"
       ]
     },
     "movy": {
@@ -127,14 +119,12 @@
         "https://www.flikhub.net"
       ]
     },
-    "chillflix": {
-      "name": "Chillflix",
+    "cinejoy": {
+      "name": "Cinejoy",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://chillflix.lol",
-        "https://toflix.co",
-        "https://vuflix.co"
+        "https://cinejoy.pk"
       ]
     },
     "way2movies": {
@@ -245,6 +235,16 @@
       "starred": false,
       "hosts": [
         "https://bingebang.sx"
+      ]
+    },
+    "chillflix": {
+      "name": "Chillflix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://chillflix.lol",
+        "https://toflix.co",
+        "https://vuflix.co"
       ]
     },
     "lightflix": {
