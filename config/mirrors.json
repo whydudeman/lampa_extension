@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-09T17:36:48.172Z",
+  "updatedAt": "2026-12-10T19:12:37.187Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,15 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "movy": {
-      "name": "Movy",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://www.movy.sx",
-        "http://www.racz.to"
       ]
     },
     "vumeto": {
@@ -127,15 +118,13 @@
         "https://cinejoy.pk"
       ]
     },
-    "way2movies": {
-      "name": "Way2Movies",
+    "movy": {
+      "name": "Movy",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://way2movies.vip",
-        "https://old.way2movies.vip",
-        "https://beta.way2movies.live",
-        "https://way2movies.live"
+        "https://www.movy.sx",
+        "http://www.racz.to"
       ]
     },
     "moanatv": {
@@ -209,8 +198,8 @@
       "starred": false,
       "hosts": [
         "https://ghostflix.st",
-        "https://redflix.st",
-        "https://redflix.ac"
+        "https://redflix.ac",
+        "https://wolftv.st"
       ]
     },
     "dulo": {
@@ -247,6 +236,25 @@
         "https://vuflix.co"
       ]
     },
+    "way2movies": {
+      "name": "Way2Movies",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://way2movies.vip",
+        "https://old.way2movies.vip",
+        "https://beta.way2movies.live",
+        "https://way2movies.live"
+      ]
+    },
+    "watched": {
+      "name": "watched",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://watched.cx"
+      ]
+    },
     "lightflix": {
       "name": "Lightflix",
       "section": "Stream Aggregators",
@@ -265,6 +273,14 @@
         "https://snugtv.one"
       ]
     },
+    "reeflix": {
+      "name": "Reeflix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://reeflix.st"
+      ]
+    },
     "mzone": {
       "name": "M-Zone",
       "section": "Stream Aggregators",
@@ -280,14 +296,6 @@
       "starred": false,
       "hosts": [
         "https://thugtv.st"
-      ]
-    },
-    "reeflix": {
-      "name": "Reeflix",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://reeflix.st"
       ]
     },
     "movienight": {
@@ -312,6 +320,16 @@
       "starred": false,
       "hosts": [
         "https://moviebite.org"
+      ]
+    },
+    "tonitrus": {
+      "name": "Tonitrus",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://tonitrus.online",
+        "https://tonitrus.live",
+        "https://tonitrus.stream"
       ]
     },
     "svstream": {
@@ -348,6 +366,14 @@
         "https://cinema.army"
       ]
     },
+    "nuuh": {
+      "name": "NUUH",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://nuuh.lat"
+      ]
+    },
     "rivo": {
       "name": "RIVO",
       "section": "Stream Aggregators",
@@ -363,6 +389,14 @@
       "hosts": [
         "https://taroflix.net",
         "https://cinetaro.to"
+      ]
+    },
+    "reelby": {
+      "name": "Reelby",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://reelby.st"
       ]
     },
     "plyx": {
@@ -413,14 +447,6 @@
         "https://zxcstream.com"
       ]
     },
-    "watched": {
-      "name": "watched",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://watched.cx"
-      ]
-    },
     "greybox": {
       "name": "GreyBox",
       "section": "Stream Aggregators",
@@ -464,14 +490,6 @@
         "https://kaizoku.site"
       ]
     },
-    "driftly": {
-      "name": "driftly",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://driftly.live"
-      ]
-    },
     "vaultplayer": {
       "name": "VaultPlayer",
       "section": "Stream Aggregators",
@@ -494,14 +512,6 @@
       "starred": false,
       "hosts": [
         "https://pflix.net"
-      ]
-    },
-    "tonitrus": {
-      "name": "Tonitrus",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://tonitrus.online"
       ]
     },
     "hivex": {
@@ -542,6 +552,14 @@
       "starred": false,
       "hosts": [
         "https://cinebros.net"
+      ]
+    },
+    "flixheaven": {
+      "name": "FlixHeaven",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://flixheaven.com"
       ]
     },
     "mapple": {
@@ -1007,15 +1025,6 @@
       "hosts": [
         "https://www.aurorascreen.mov",
         "https://www.aurorascreen.org"
-      ]
-    },
-    "vidbox": {
-      "name": "Vidbox",
-      "section": "Multi-Server",
-      "starred": false,
-      "hosts": [
-        "https://vidbox.wtf",
-        "https://cinehd.vc"
       ]
     },
     "candlestream": {
