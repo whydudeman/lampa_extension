@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-10T19:12:37.187Z",
+  "updatedAt": "2026-12-11T20:26:35.043Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,14 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "vumeto": {
-      "name": "Vumeto",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://vumeto.live"
       ]
     },
     "7movies": {
@@ -127,13 +119,12 @@
         "http://www.racz.to"
       ]
     },
-    "moanatv": {
-      "name": "moanatv.",
+    "vumeto": {
+      "name": "Vumeto",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://moanatv.lfmx.app",
-        "https://moanatv.live"
+        "https://vumeto.live"
       ]
     },
     "reelix": {
@@ -247,6 +238,15 @@
         "https://way2movies.live"
       ]
     },
+    "moanatv": {
+      "name": "moanatv.",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://moanatv.lfmx.app",
+        "https://moanatv.live"
+      ]
+    },
     "watched": {
       "name": "watched",
       "section": "Stream Aggregators",
@@ -295,7 +295,7 @@
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://thugtv.st"
+        "https://thugtv.cc"
       ]
     },
     "movienight": {
@@ -504,14 +504,6 @@
       "starred": false,
       "hosts": [
         "https://vidplay.to"
-      ]
-    },
-    "pflix": {
-      "name": "PFlix",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://pflix.net"
       ]
     },
     "hivex": {
@@ -1040,7 +1032,7 @@
       "section": "Multi-Server",
       "starred": false,
       "hosts": [
-        "https://hydrahd.gd",
+        "https://hydrahd.app",
         "https://hydrahd.com"
       ]
     },
@@ -1241,14 +1233,6 @@
       "starred": false,
       "hosts": [
         "https://ev01.ws"
-      ]
-    },
-    "warflix": {
-      "name": "Warflix",
-      "section": "Multi-Server",
-      "starred": false,
-      "hosts": [
-        "https://warflix.im"
       ]
     },
     "flixfusion": {
