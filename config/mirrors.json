@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-11T20:26:35.043Z",
+  "updatedAt": "2026-12-12T19:16:03.173Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,15 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "7movies": {
-      "name": "7Movies",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://7movies.mn",
-        "https://7shows.st"
       ]
     },
     "catflix": {
@@ -127,13 +118,13 @@
         "https://vumeto.live"
       ]
     },
-    "reelix": {
-      "name": "Reelix",
+    "7movies": {
+      "name": "7Movies",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://reelix.ac",
-        "https://coreflix.tv"
+        "https://7movies.mn",
+        "https://7shows.st"
       ]
     },
     "rive": {
@@ -245,6 +236,15 @@
       "hosts": [
         "https://moanatv.lfmx.app",
         "https://moanatv.live"
+      ]
+    },
+    "reelix": {
+      "name": "Reelix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://reelix.ac",
+        "https://coreflix.tv"
       ]
     },
     "watched": {
