@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-12T19:16:03.173Z",
+  "updatedAt": "2026-12-13T18:49:24.579Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,14 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "catflix": {
-      "name": "Catflix",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://catflix.mov"
       ]
     },
     "popcornmovies": {
@@ -127,17 +119,12 @@
         "https://7shows.st"
       ]
     },
-    "rive": {
-      "name": "Rive",
+    "catflix": {
+      "name": "Catflix",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://www.rivestream.app",
-        "https://rivestream.st",
-        "https://rivestream.pro",
-        "https://rivestream.cz",
-        "https://watch.corsflix.net",
-        "https://watch.corsflix.dpdns.org"
+        "https://catflix.mov"
       ]
     },
     "sleepy": {
@@ -245,6 +232,19 @@
       "hosts": [
         "https://reelix.ac",
         "https://coreflix.tv"
+      ]
+    },
+    "rive": {
+      "name": "Rive",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://www.rivestream.app",
+        "https://rivestream.st",
+        "https://rivestream.pro",
+        "https://rivestream.cz",
+        "https://watch.corsflix.net",
+        "https://watch.corsflix.dpdns.org"
       ]
     },
     "watched": {
@@ -399,11 +399,12 @@
         "https://reelby.st"
       ]
     },
-    "plyx": {
-      "name": "Plyx",
+    "chillnight": {
+      "name": "Chillnight",
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
+        "https://chillnight.cc",
         "https://plyx.cc"
       ]
     },
@@ -1232,7 +1233,10 @@
       "section": "Multi-Server",
       "starred": false,
       "hosts": [
-        "https://ev01.ws"
+        "https://ev01.ws",
+        "https://bingebox24.org",
+        "https://cine2am.org",
+        "https://take2tv.org"
       ]
     },
     "flixfusion": {
