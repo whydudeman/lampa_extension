@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-13T18:49:24.579Z",
+  "updatedAt": "2026-12-14T20:23:23.304Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,15 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "popcornmovies": {
-      "name": "PopcornMovies",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://popcornmovies.st",
-        "https://bingebox.st"
       ]
     },
     "atlantic": {
@@ -127,6 +118,15 @@
         "https://catflix.mov"
       ]
     },
+    "popcornmovies": {
+      "name": "PopcornMovies",
+      "section": "Stream Aggregators",
+      "starred": true,
+      "hosts": [
+        "https://popcornmovies.st",
+        "https://bingebox.st"
+      ]
+    },
     "sleepy": {
       "name": "Sleepy",
       "section": "Stream Aggregators",
@@ -150,6 +150,8 @@
       "starred": false,
       "hosts": [
         "https://flixer.gd",
+        "https://flixer.su",
+        "https://flixer.cx",
         "https://hexa.su"
       ]
     },
@@ -306,6 +308,14 @@
         "https://movienig.ht"
       ]
     },
+    "reelby": {
+      "name": "Reelby",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://reelby.st"
+      ]
+    },
     "koddo": {
       "name": "Koddo",
       "section": "Stream Aggregators",
@@ -389,14 +399,6 @@
       "hosts": [
         "https://taroflix.net",
         "https://cinetaro.to"
-      ]
-    },
-    "reelby": {
-      "name": "Reelby",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://reelby.st"
       ]
     },
     "chillnight": {
@@ -553,6 +555,14 @@
       "starred": false,
       "hosts": [
         "https://flixheaven.com"
+      ]
+    },
+    "movi47": {
+      "name": "Movi47",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://movi47.site"
       ]
     },
     "mapple": {
@@ -751,6 +761,14 @@
         "https://rips.cc"
       ]
     },
+    "tungtube": {
+      "name": "TungTube",
+      "section": "Dedicated-Server",
+      "starred": false,
+      "hosts": [
+        "https://media.tung.download"
+      ]
+    },
     "pressplay": {
       "name": "PressPlay",
       "section": "Dedicated-Server",
@@ -828,7 +846,8 @@
       "section": "Dedicated-Server",
       "starred": false,
       "hosts": [
-        "https://play4u.org"
+        "https://play4u.org",
+        "https://hdplay4u.tv"
       ]
     },
     "onionplay": {
