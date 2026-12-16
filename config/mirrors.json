@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-14T20:23:23.304Z",
+  "updatedAt": "2026-12-16T00:00:09.541Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,15 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "atlantic": {
-      "name": "Atlantic",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://atlantic.bz",
-        "https://fprime.at"
       ]
     },
     "shuttletv": {
@@ -127,12 +118,13 @@
         "https://bingebox.st"
       ]
     },
-    "sleepy": {
-      "name": "Sleepy",
+    "atlantic": {
+      "name": "Atlantic",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://sleepy.lat"
+        "https://atlantic.bz",
+        "https://fprime.at"
       ]
     },
     "meowtv": {
@@ -227,13 +219,13 @@
         "https://moanatv.live"
       ]
     },
-    "reelix": {
-      "name": "Reelix",
+    "cuebox": {
+      "name": "Cuebox",
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://reelix.ac",
-        "https://coreflix.tv"
+        "https://cuebox.tv",
+        "https://reelix.ac"
       ]
     },
     "rive": {
@@ -247,6 +239,14 @@
         "https://rivestream.cz",
         "https://watch.corsflix.net",
         "https://watch.corsflix.dpdns.org"
+      ]
+    },
+    "sleepy": {
+      "name": "Sleepy",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://sleepy.lat"
       ]
     },
     "watched": {
@@ -398,7 +398,7 @@
       "starred": false,
       "hosts": [
         "https://taroflix.net",
-        "https://cinetaro.to"
+        "https://cinetaro.mov"
       ]
     },
     "chillnight": {
@@ -406,16 +406,7 @@
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://chillnight.cc",
-        "https://plyx.cc"
-      ]
-    },
-    "subzero": {
-      "name": "SubZero",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://subzero.pw"
+        "https://chillnight.cc"
       ]
     },
     "zenox": {
@@ -509,6 +500,14 @@
         "https://vidplay.to"
       ]
     },
+    "nontonflix": {
+      "name": "NontonFlix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://nontonflix.com"
+      ]
+    },
     "hivex": {
       "name": "HiveX",
       "section": "Stream Aggregators",
@@ -563,6 +562,14 @@
       "starred": false,
       "hosts": [
         "https://movi47.site"
+      ]
+    },
+    "cyneva": {
+      "name": "Cyneva",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://cyneva.space"
       ]
     },
     "mapple": {
@@ -847,7 +854,8 @@
       "starred": false,
       "hosts": [
         "https://play4u.org",
-        "https://hdplay4u.tv"
+        "https://hdplay4u.tv",
+        "https://vegaplay.im"
       ]
     },
     "onionplay": {
@@ -1022,14 +1030,6 @@
         "https://fireflix4.pages.dev"
       ]
     },
-    "tonkacine": {
-      "name": "TonkaCine",
-      "section": "Multi-Server",
-      "starred": false,
-      "hosts": [
-        "https://tonkacine.watch"
-      ]
-    },
     "aurorascreen": {
       "name": "AuroraScreen",
       "section": "Multi-Server",
@@ -1037,6 +1037,22 @@
       "hosts": [
         "https://www.aurorascreen.mov",
         "https://www.aurorascreen.org"
+      ]
+    },
+    "vidbox": {
+      "name": "Vidbox",
+      "section": "Multi-Server",
+      "starred": false,
+      "hosts": [
+        "https://vidbox.wtf"
+      ]
+    },
+    "notflix": {
+      "name": "Notflix",
+      "section": "Multi-Server",
+      "starred": false,
+      "hosts": [
+        "https://www.notflixtv.com"
       ]
     },
     "candlestream": {
