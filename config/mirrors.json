@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-16T00:00:09.541Z",
+  "updatedAt": "2026-12-16T15:02:37.915Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,15 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "shuttletv": {
-      "name": "ShuttleTV",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://shuttletv.pk",
-        "https://shuttletv.me"
       ]
     },
     "sweetfox": {
@@ -127,13 +118,13 @@
         "https://fprime.at"
       ]
     },
-    "meowtv": {
-      "name": "MeowTV",
+    "shuttletv": {
+      "name": "ShuttleTV",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://meowtv.ru",
-        "https://flickystream.mov"
+        "https://shuttletv.pk",
+        "https://shuttletv.me"
       ]
     },
     "flixer": {
@@ -249,6 +240,15 @@
         "https://sleepy.lat"
       ]
     },
+    "meowtv": {
+      "name": "MeowTV",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://meowtv.ru",
+        "https://flickystream.mov"
+      ]
+    },
     "watched": {
       "name": "watched",
       "section": "Stream Aggregators",
@@ -297,7 +297,8 @@
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://thugtv.cc"
+        "https://thugtv.cc",
+        "https://imovies.st"
       ]
     },
     "movienight": {
@@ -366,14 +367,6 @@
       "starred": false,
       "hosts": [
         "https://daoban.lol"
-      ]
-    },
-    "cinemabz": {
-      "name": "Cinema (BZ)",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://cinema.army"
       ]
     },
     "nuuh": {
