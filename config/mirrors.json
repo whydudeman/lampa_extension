@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-16T15:02:37.915Z",
+  "updatedAt": "2026-12-17T10:45:05.946Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -10,23 +10,12 @@
         "https://7plus.com.au"
       ]
     },
-    "sweetfox": {
-      "name": "SweetFox",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://sweetfox.st",
-        "http://sweetfox.app",
-        "https://111flix.net"
-      ]
-    },
     "flystream": {
       "name": "FlyStream",
       "section": "Stream Aggregators",
       "starred": true,
       "hosts": [
-        "https://flystream.net",
-        "https://flystream.pk"
+        "https://flystream.net"
       ]
     },
     "cinelite": {
@@ -114,7 +103,7 @@
       "section": "Stream Aggregators",
       "starred": true,
       "hosts": [
-        "https://atlantic.bz",
+        "https://atlantic.st",
         "https://fprime.at"
       ]
     },
@@ -127,15 +116,14 @@
         "https://shuttletv.me"
       ]
     },
-    "flixer": {
-      "name": "Flixer",
+    "sweetfox": {
+      "name": "SweetFox",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://flixer.gd",
-        "https://flixer.su",
-        "https://flixer.cx",
-        "https://hexa.su"
+        "https://sweetfox.st",
+        "http://sweetfox.app",
+        "https://111flix.net"
       ]
     },
     "nexa": {
@@ -247,6 +235,17 @@
       "hosts": [
         "https://meowtv.ru",
         "https://flickystream.mov"
+      ]
+    },
+    "flixer": {
+      "name": "Flixer",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://flixer.gd",
+        "https://flixer.su",
+        "https://flixer.cx",
+        "https://hexa.su"
       ]
     },
     "watched": {
@@ -501,6 +500,14 @@
         "https://nontonflix.com"
       ]
     },
+    "nflix": {
+      "name": "Nflix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://nflixtv.cc"
+      ]
+    },
     "hivex": {
       "name": "HiveX",
       "section": "Stream Aggregators",
@@ -549,20 +556,20 @@
         "https://flixheaven.com"
       ]
     },
-    "movi47": {
-      "name": "Movi47",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://movi47.site"
-      ]
-    },
     "cyneva": {
       "name": "Cyneva",
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
         "https://cyneva.space"
+      ]
+    },
+    "donkey": {
+      "name": "Donkey",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://www.donkey.to"
       ]
     },
     "mapple": {
@@ -646,6 +653,14 @@
       "starred": false,
       "hosts": [
         "https://kofi.mov"
+      ]
+    },
+    "movi47": {
+      "name": "Movi47",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://movi47.site"
       ]
     },
     "screenscape": {
