@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-17T10:45:05.946Z",
+  "updatedAt": "2026-12-18T10:18:20.432Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,14 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "flystream": {
-      "name": "FlyStream",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://flystream.net"
       ]
     },
     "cinelite": {
@@ -126,12 +118,12 @@
         "https://111flix.net"
       ]
     },
-    "nexa": {
-      "name": "Nexa",
+    "flystream": {
+      "name": "FlyStream",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://nexa.mov"
+        "https://flystream.net"
       ]
     },
     "ghostflix": {
@@ -157,7 +149,8 @@
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://spacedom.live"
+        "https://spacedom.live",
+        "https://spacedom.vip"
       ]
     },
     "bingebang": {
@@ -248,6 +241,14 @@
         "https://hexa.su"
       ]
     },
+    "nexa": {
+      "name": "Nexa",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://nexa.mov"
+      ]
+    },
     "watched": {
       "name": "watched",
       "section": "Stream Aggregators",
@@ -274,14 +275,6 @@
         "https://snugtv.one"
       ]
     },
-    "reeflix": {
-      "name": "Reeflix",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://reeflix.st"
-      ]
-    },
     "mzone": {
       "name": "M-Zone",
       "section": "Stream Aggregators",
@@ -298,6 +291,14 @@
       "hosts": [
         "https://thugtv.cc",
         "https://imovies.st"
+      ]
+    },
+    "reeflix": {
+      "name": "Reeflix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://reeflix.st"
       ]
     },
     "movienight": {
@@ -572,6 +573,17 @@
         "https://www.donkey.to"
       ]
     },
+    "framextv": {
+      "name": "frameXTV",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://framextv.fun",
+        "https://framextv.xyz",
+        "https://framextv.tech",
+        "https://framextv.cc"
+      ]
+    },
     "mapple": {
       "name": "Mapple",
       "section": "Stream Aggregators",
@@ -620,14 +632,6 @@
       "starred": false,
       "hosts": [
         "https://zoryva.me"
-      ]
-    },
-    "framextv": {
-      "name": "frameXTV",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://framextv.fun"
       ]
     },
     "nocturne": {
@@ -781,7 +785,8 @@
       "section": "Dedicated-Server",
       "starred": false,
       "hosts": [
-        "https://media.tung.download"
+        "https://media.tung.download",
+        "https://kinora.lol"
       ]
     },
     "pressplay": {
