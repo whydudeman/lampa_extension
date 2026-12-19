@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-18T10:18:20.432Z",
+  "updatedAt": "2026-12-19T09:51:06.087Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,14 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "cinelite": {
-      "name": "CineLite",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://cinelite.st"
       ]
     },
     "vivarium": {
@@ -126,14 +118,12 @@
         "https://flystream.net"
       ]
     },
-    "ghostflix": {
-      "name": "Ghostflix",
+    "cinelite": {
+      "name": "CineLite",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://ghostflix.st",
-        "https://redflix.ac",
-        "https://wolftv.st"
+        "https://cinelite.st"
       ]
     },
     "dulo": {
@@ -247,6 +237,16 @@
       "starred": false,
       "hosts": [
         "https://nexa.mov"
+      ]
+    },
+    "ghostflix": {
+      "name": "Ghostflix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://ghostflix.st",
+        "https://redflix.ac",
+        "https://wolftv.st"
       ]
     },
     "watched": {
