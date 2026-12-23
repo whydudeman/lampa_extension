@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-22T10:58:37.795Z",
+  "updatedAt": "2026-12-23T11:08:38.152Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,15 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "movy": {
-      "name": "Movy",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "http://movy.sc",
-        "http://www.racz.to"
       ]
     },
     "vumeto": {
@@ -125,14 +116,13 @@
         "https://cinejoy.pk"
       ]
     },
-    "chillflix": {
-      "name": "Chillflix",
+    "movy": {
+      "name": "Movy",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://chillflix.lol",
-        "https://toflix.co",
-        "https://vuflix.co"
+        "http://movy.sc",
+        "http://www.racz.to"
       ]
     },
     "way2movies": {
@@ -249,6 +239,16 @@
         "https://bingebang.sx"
       ]
     },
+    "chillflix": {
+      "name": "Chillflix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://chillflix.lol",
+        "https://toflix.co",
+        "https://vuflix.co"
+      ]
+    },
     "rivo": {
       "name": "RIVO",
       "section": "Stream Aggregators",
@@ -263,6 +263,14 @@
       "starred": false,
       "hosts": [
         "https://watched.cx"
+      ]
+    },
+    "moonflix": {
+      "name": "Moonflix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://moonflix.website"
       ]
     },
     "reeflix": {
@@ -280,6 +288,14 @@
       "hosts": [
         "https://lightflix.app",
         "https://afterdusk.app"
+      ]
+    },
+    "nuuh": {
+      "name": "NUUH",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://nuuh.lat"
       ]
     },
     "bingr": {
@@ -351,28 +367,12 @@
         "https://diostream.cc"
       ]
     },
-    "moonflix": {
-      "name": "Moonflix",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://moonflix.website"
-      ]
-    },
     "daoban": {
       "name": "Daoban",
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
         "https://daoban.lol"
-      ]
-    },
-    "nuuh": {
-      "name": "NUUH",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://nuuh.lat"
       ]
     },
     "taroflix": {
@@ -422,6 +422,14 @@
       "starred": false,
       "hosts": [
         "https://www.greyboxtv.stream"
+      ]
+    },
+    "streamlyfun": {
+      "name": "StreamlyFun",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://streamlyfun.nl"
       ]
     },
     "bowd": {
@@ -481,14 +489,6 @@
       "starred": false,
       "hosts": [
         "https://nontonflix.com"
-      ]
-    },
-    "nflix": {
-      "name": "Nflix",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://nflixtv.eu"
       ]
     },
     "hivex": {
