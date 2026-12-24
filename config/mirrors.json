@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-23T11:08:38.152Z",
+  "updatedAt": "2026-12-24T11:09:49.602Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -10,21 +10,14 @@
         "https://7plus.com.au"
       ]
     },
-    "vumeto": {
-      "name": "Vumeto",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://vumeto.live"
-      ]
-    },
     "7movies": {
       "name": "7Movies",
       "section": "Stream Aggregators",
       "starred": true,
       "hosts": [
         "https://7movies.mn",
-        "https://7shows.st"
+        "https://7shows.st",
+        "https://7movies.la"
       ]
     },
     "catflix": {
@@ -125,15 +118,12 @@
         "http://www.racz.to"
       ]
     },
-    "way2movies": {
-      "name": "Way2Movies",
+    "vumeto": {
+      "name": "Vumeto",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://way2movies.vip",
-        "https://old.way2movies.vip",
-        "https://beta.way2movies.live",
-        "https://way2movies.live"
+        "https://vumeto.live"
       ]
     },
     "moanatv": {
@@ -218,7 +208,7 @@
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://dulo.mov"
+        "https://dulo.foo"
       ]
     },
     "spacedom": {
@@ -247,6 +237,25 @@
         "https://chillflix.lol",
         "https://toflix.co",
         "https://vuflix.co"
+      ]
+    },
+    "way2movies": {
+      "name": "Way2Movies",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://way2movies.vip",
+        "https://old.way2movies.vip",
+        "https://beta.way2movies.live",
+        "https://way2movies.live"
+      ]
+    },
+    "daoban": {
+      "name": "Daoban",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://daoban.lol"
       ]
     },
     "rivo": {
@@ -365,14 +374,6 @@
         "https://svstream.cc",
         "https://nomorflix.cc",
         "https://diostream.cc"
-      ]
-    },
-    "daoban": {
-      "name": "Daoban",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://daoban.lol"
       ]
     },
     "taroflix": {
@@ -830,7 +831,7 @@
       "starred": false,
       "hosts": [
         "https://play4u.org",
-        "https://hdplay4u.tv",
+        "https://hdplay4u.net",
         "https://vegaplay.im"
       ]
     },
