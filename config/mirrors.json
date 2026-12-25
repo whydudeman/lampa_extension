@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-24T11:09:49.602Z",
+  "updatedAt": "2026-12-25T11:18:33.055Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,16 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "7movies": {
-      "name": "7Movies",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://7movies.mn",
-        "https://7shows.st",
-        "https://7movies.la"
       ]
     },
     "catflix": {
@@ -126,13 +116,14 @@
         "https://vumeto.live"
       ]
     },
-    "moanatv": {
-      "name": "moanatv.",
+    "7movies": {
+      "name": "7Movies",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://moanatv.live",
-        "https://moanatv.lfmx.app"
+        "https://7movies.mn",
+        "https://7shows.st",
+        "https://7movies.la"
       ]
     },
     "cuebox": {
@@ -256,6 +247,15 @@
       "starred": false,
       "hosts": [
         "https://daoban.lol"
+      ]
+    },
+    "moanatv": {
+      "name": "moanatv.",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://moanatv.live",
+        "https://moanatv.lfmx.app"
       ]
     },
     "rivo": {
