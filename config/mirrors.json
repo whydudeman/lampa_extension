@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-25T11:18:33.055Z",
+  "updatedAt": "2026-12-26T10:47:43.510Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,14 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "catflix": {
-      "name": "Catflix",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://catflix.mov"
       ]
     },
     "popcornmovies": {
@@ -126,13 +118,12 @@
         "https://7movies.la"
       ]
     },
-    "cuebox": {
-      "name": "Cuebox",
+    "catflix": {
+      "name": "Catflix",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://cuebox.tv",
-        "https://reelix.ac"
+        "https://catflix.mov"
       ]
     },
     "rive": {
@@ -258,6 +249,24 @@
         "https://moanatv.lfmx.app"
       ]
     },
+    "thugtv": {
+      "name": "ThugTV",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://thugtv.cc",
+        "https://imovies.st"
+      ]
+    },
+    "cuebox": {
+      "name": "Cuebox",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://cuebox.tv",
+        "https://reelix.ac"
+      ]
+    },
     "rivo": {
       "name": "RIVO",
       "section": "Stream Aggregators",
@@ -325,13 +334,12 @@
         "https://m-zone.org"
       ]
     },
-    "thugtv": {
-      "name": "ThugTV",
+    "4movie": {
+      "name": "4Movie",
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://thugtv.cc",
-        "https://imovies.st"
+        "https://4movie.in"
       ]
     },
     "movienight": {
@@ -391,14 +399,6 @@
       "starred": false,
       "hosts": [
         "https://chillnight.cc"
-      ]
-    },
-    "4movie": {
-      "name": "4Movie",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://4movie.in"
       ]
     },
     "shrooms": {
@@ -714,7 +714,7 @@
       "hosts": [
         "https://cno.to",
         "https://beta.cno.to",
-        "https://fli.cx"
+        "https://movy.pw"
       ]
     },
     "bikiniflix": {
