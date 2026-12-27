@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-26T10:47:43.510Z",
+  "updatedAt": "2026-12-27T10:56:23.304Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,15 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "popcornmovies": {
-      "name": "PopcornMovies",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://popcornmovies.st",
-        "https://bingebox.st"
       ]
     },
     "atlantic": {
@@ -126,17 +117,21 @@
         "https://catflix.mov"
       ]
     },
-    "rive": {
-      "name": "Rive",
+    "dulo": {
+      "name": "dulo",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://www.rivestream.app",
-        "https://rivestream.st",
-        "https://rivestream.pro",
-        "https://rivestream.cz",
-        "https://watch.corsflix.net",
-        "https://watch.corsflix.dpdns.org"
+        "https://dulo.foo"
+      ]
+    },
+    "popcornmovies": {
+      "name": "PopcornMovies",
+      "section": "Stream Aggregators",
+      "starred": true,
+      "hosts": [
+        "https://popcornmovies.st",
+        "https://bingebox.st"
       ]
     },
     "sleepy": {
@@ -183,14 +178,6 @@
         "https://ghostflix.st",
         "https://redflix.ac",
         "https://wolftv.st"
-      ]
-    },
-    "dulo": {
-      "name": "dulo",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://dulo.foo"
       ]
     },
     "spacedom": {
@@ -267,6 +254,19 @@
         "https://reelix.ac"
       ]
     },
+    "rive": {
+      "name": "Rive",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://www.rivestream.app",
+        "https://rivestream.st",
+        "https://rivestream.pro",
+        "https://rivestream.cz",
+        "https://watch.corsflix.net",
+        "https://watch.corsflix.dpdns.org"
+      ]
+    },
     "rivo": {
       "name": "RIVO",
       "section": "Stream Aggregators",
@@ -322,7 +322,19 @@
       "starred": false,
       "hosts": [
         "https://bingr.st",
+        "https://bingr.ac",
         "https://snugtv.one"
+      ]
+    },
+    "cinemaos": {
+      "name": "CinemaOS",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://cinemaos.live",
+        "https://cinemaos.tech",
+        "https://cinemaos.me",
+        "https://cinemaos.in"
       ]
     },
     "mzone": {
@@ -439,17 +451,6 @@
       "starred": false,
       "hosts": [
         "https://bowdtv.com"
-      ]
-    },
-    "cinemaos": {
-      "name": "CinemaOS",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://cinemaos.live",
-        "https://cinemaos.tech",
-        "https://cinemaos.me",
-        "https://cinemaos.in"
       ]
     },
     "stellar": {
@@ -714,7 +715,7 @@
       "hosts": [
         "https://cno.to",
         "https://beta.cno.to",
-        "https://movy.pw"
+        "https://fli.cx"
       ]
     },
     "bikiniflix": {
@@ -840,7 +841,7 @@
       "section": "Dedicated-Server",
       "starred": false,
       "hosts": [
-        "https://onionplay.ae"
+        "https://onionplay.media"
       ]
     },
     "m4uhd": {
@@ -1054,7 +1055,7 @@
       "section": "Multi-Server",
       "starred": false,
       "hosts": [
-        "https://heartives.pages.dev"
+        "https://heartive.watch"
       ]
     },
     "vylatube": {
