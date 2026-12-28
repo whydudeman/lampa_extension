@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-27T10:56:23.304Z",
+  "updatedAt": "2026-12-28T12:47:12.973Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,15 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "atlantic": {
-      "name": "Atlantic",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://atlantic.st",
-        "https://fprime.at"
       ]
     },
     "shuttletv": {
@@ -104,9 +95,9 @@
       "section": "Stream Aggregators",
       "starred": true,
       "hosts": [
-        "https://7movies.mn",
+        "https://7movies.la",
         "https://7shows.st",
-        "https://7movies.la"
+        "https://7movies.mn"
       ]
     },
     "catflix": {
@@ -132,6 +123,25 @@
       "hosts": [
         "https://popcornmovies.st",
         "https://bingebox.st"
+      ]
+    },
+    "atlantic": {
+      "name": "Atlantic",
+      "section": "Stream Aggregators",
+      "starred": true,
+      "hosts": [
+        "https://atlantic.st",
+        "https://fprime.at"
+      ]
+    },
+    "ghostflix": {
+      "name": "Ghostflix",
+      "section": "Stream Aggregators",
+      "starred": true,
+      "hosts": [
+        "https://ghostflix.st",
+        "https://redflix.ac",
+        "https://wolftv.st"
       ]
     },
     "sleepy": {
@@ -170,16 +180,6 @@
         "https://nexa.mov"
       ]
     },
-    "ghostflix": {
-      "name": "Ghostflix",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://ghostflix.st",
-        "https://redflix.ac",
-        "https://wolftv.st"
-      ]
-    },
     "spacedom": {
       "name": "Spacedom",
       "section": "Stream Aggregators",
@@ -198,16 +198,6 @@
         "https://bingebang.sx"
       ]
     },
-    "chillflix": {
-      "name": "Chillflix",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://chillflix.lol",
-        "https://toflix.co",
-        "https://vuflix.co"
-      ]
-    },
     "way2movies": {
       "name": "Way2Movies",
       "section": "Stream Aggregators",
@@ -219,19 +209,12 @@
         "https://way2movies.live"
       ]
     },
-    "daoban": {
-      "name": "Daoban",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://daoban.lol"
-      ]
-    },
     "moanatv": {
       "name": "moanatv.",
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
+        "https://moana.st",
         "https://moanatv.live",
         "https://moanatv.lfmx.app"
       ]
@@ -267,6 +250,24 @@
         "https://watch.corsflix.dpdns.org"
       ]
     },
+    "bingr": {
+      "name": "Bingr",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://bingr.st",
+        "https://bingr.ac",
+        "https://snugtv.one"
+      ]
+    },
+    "4movie": {
+      "name": "4movie",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://4movie.in"
+      ]
+    },
     "rivo": {
       "name": "RIVO",
       "section": "Stream Aggregators",
@@ -281,6 +282,25 @@
       "starred": false,
       "hosts": [
         "https://watched.cx"
+      ]
+    },
+    "chillflix": {
+      "name": "Chillflix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://chillflix.lol",
+        "https://toflix.co",
+        "https://vuflix.co"
+      ]
+    },
+    "daoban": {
+      "name": "Daoban",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://daoban.lol",
+        "https://daoban.mom"
       ]
     },
     "moonflix": {
@@ -316,16 +336,6 @@
         "https://nuuh.lat"
       ]
     },
-    "bingr": {
-      "name": "Bingr",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://bingr.st",
-        "https://bingr.ac",
-        "https://snugtv.one"
-      ]
-    },
     "cinemaos": {
       "name": "CinemaOS",
       "section": "Stream Aggregators",
@@ -344,14 +354,6 @@
       "hosts": [
         "https://m-zone.cc",
         "https://m-zone.org"
-      ]
-    },
-    "4movie": {
-      "name": "4Movie",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://4movie.in"
       ]
     },
     "movienight": {
@@ -437,14 +439,6 @@
         "https://www.greyboxtv.stream"
       ]
     },
-    "streamlyfun": {
-      "name": "StreamlyFun",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://streamlyfun.nl"
-      ]
-    },
     "bowd": {
       "name": "Bowd",
       "section": "Stream Aggregators",
@@ -459,6 +453,14 @@
       "starred": false,
       "hosts": [
         "https://stellar.rip"
+      ]
+    },
+    "7stream": {
+      "name": "7Stream",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://7stream.dpdns.org"
       ]
     },
     "kaizoku": {
@@ -509,6 +511,14 @@
         "https://willowmovies.com"
       ]
     },
+    "streamlyfun": {
+      "name": "StreamlyFun",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://streamlyfun.nl"
+      ]
+    },
     "nxsha": {
       "name": "Nxsha",
       "section": "Stream Aggregators",
@@ -531,6 +541,14 @@
       "starred": false,
       "hosts": [
         "https://cinebros.net"
+      ]
+    },
+    "movigato": {
+      "name": "MoviGato",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://movigato.lol"
       ]
     },
     "flixheaven": {
@@ -671,7 +689,8 @@
       "hosts": [
         "https://aether.st",
         "https://aether.cx",
-        "https://aether.ist"
+        "https://aether.ist",
+        "https://aether.bar"
       ]
     },
     "kstream": {
@@ -974,6 +993,15 @@
         "https://anicine.live"
       ]
     },
+    "aurorascreen": {
+      "name": "AuroraScreen",
+      "section": "Multi-Server",
+      "starred": false,
+      "hosts": [
+        "https://www.aurorascreen.mov",
+        "https://www.aurorascreen.org"
+      ]
+    },
     "primeshows": {
       "name": "Primeshows",
       "section": "Multi-Server",
@@ -1000,13 +1028,12 @@
         "https://fireflix4.pages.dev"
       ]
     },
-    "aurorascreen": {
-      "name": "AuroraScreen",
+    "histream": {
+      "name": "histream",
       "section": "Multi-Server",
       "starred": false,
       "hosts": [
-        "https://www.aurorascreen.mov",
-        "https://www.aurorascreen.org"
+        "https://histream.dpdns.org"
       ]
     },
     "vidbox": {
@@ -1208,11 +1235,13 @@
         "https://www.moviestowatch.top"
       ]
     },
-    "phland": {
-      "name": "Phland",
+    "moviepire": {
+      "name": "Moviepire",
       "section": "Multi-Server",
       "starred": false,
       "hosts": [
+        "https://moviepire.ru",
+        "https://moviepire.org",
         "https://phland.org"
       ]
     },
