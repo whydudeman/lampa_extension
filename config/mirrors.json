@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-28T12:47:12.973Z",
+  "updatedAt": "2026-12-29T11:59:01.837Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,15 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "shuttletv": {
-      "name": "ShuttleTV",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://shuttletv.pk",
-        "https://shuttletv.me"
       ]
     },
     "sweetfox": {
@@ -144,12 +135,13 @@
         "https://wolftv.st"
       ]
     },
-    "sleepy": {
-      "name": "Sleepy",
+    "shuttletv": {
+      "name": "ShuttleTV",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://sleepy.lat"
+        "https://shuttletv.pk",
+        "https://shuttletv.me"
       ]
     },
     "meowtv": {
@@ -159,17 +151,6 @@
       "hosts": [
         "https://meowtv.ru",
         "https://flickystream.mov"
-      ]
-    },
-    "flixer": {
-      "name": "Flixer",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://flixer.gd",
-        "https://flixer.su",
-        "https://flixer.cx",
-        "https://hexa.su"
       ]
     },
     "nexa": {
@@ -234,6 +215,7 @@
       "starred": false,
       "hosts": [
         "https://cuebox.tv",
+        "https://coreflix.tv",
         "https://reelix.ac"
       ]
     },
@@ -268,6 +250,23 @@
         "https://4movie.in"
       ]
     },
+    "daoban": {
+      "name": "Daoban",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://daoban.lol",
+        "https://daoban.mom"
+      ]
+    },
+    "sleepy": {
+      "name": "Sleepy",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://sleepy.lat"
+      ]
+    },
     "rivo": {
       "name": "RIVO",
       "section": "Stream Aggregators",
@@ -294,15 +293,6 @@
         "https://vuflix.co"
       ]
     },
-    "daoban": {
-      "name": "Daoban",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://daoban.lol",
-        "https://daoban.mom"
-      ]
-    },
     "moonflix": {
       "name": "Moonflix",
       "section": "Stream Aggregators",
@@ -317,15 +307,6 @@
       "starred": false,
       "hosts": [
         "https://reeflix.st"
-      ]
-    },
-    "lightflix": {
-      "name": "Lightflix",
-      "section": "Stream Aggregators",
-      "starred": false,
-      "hosts": [
-        "https://lightflix.app",
-        "https://afterdusk.app"
       ]
     },
     "nuuh": {
@@ -503,6 +484,17 @@
         "https://hivex.stream"
       ]
     },
+    "flixer": {
+      "name": "Flixer",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://flixer.gd",
+        "https://flixer.su",
+        "https://flixer.cx",
+        "https://hexa.su"
+      ]
+    },
     "willow": {
       "name": "Willow",
       "section": "Stream Aggregators",
@@ -573,6 +565,15 @@
       "starred": false,
       "hosts": [
         "https://www.donkey.to"
+      ]
+    },
+    "lightflix": {
+      "name": "Lightflix",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://lightflix.app",
+        "https://afterdusk.app"
       ]
     },
     "framextv": {
