@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-29T11:59:01.837Z",
+  "updatedAt": "2026-12-30T11:31:36.126Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,15 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "sweetfox": {
-      "name": "SweetFox",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://sweetfox.st",
-        "https://111flix.net"
       ]
     },
     "flystream": {
@@ -144,13 +135,13 @@
         "https://shuttletv.me"
       ]
     },
-    "meowtv": {
-      "name": "MeowTV",
+    "sweetfox": {
+      "name": "SweetFox",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://meowtv.ru",
-        "https://flickystream.mov"
+        "https://sweetfox.st",
+        "https://111flix.net"
       ]
     },
     "nexa": {
@@ -265,6 +256,15 @@
       "starred": false,
       "hosts": [
         "https://sleepy.lat"
+      ]
+    },
+    "meowtv": {
+      "name": "MeowTV",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://meowtv.ru",
+        "https://flickystream.mov"
       ]
     },
     "rivo": {
