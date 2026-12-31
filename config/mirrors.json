@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-30T11:31:36.126Z",
+  "updatedAt": "2026-12-31T11:54:31.529Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,14 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "flystream": {
-      "name": "FlyStream",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://flystream.net"
       ]
     },
     "cinelite": {
@@ -144,12 +136,12 @@
         "https://111flix.net"
       ]
     },
-    "nexa": {
-      "name": "Nexa",
+    "flystream": {
+      "name": "FlyStream",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://nexa.mov"
+        "https://flystream.net"
       ]
     },
     "spacedom": {
@@ -238,7 +230,7 @@
       "section": "Stream Aggregators",
       "starred": false,
       "hosts": [
-        "https://4movie.in"
+        "https://4movie.sbs"
       ]
     },
     "daoban": {
@@ -247,7 +239,8 @@
       "starred": false,
       "hosts": [
         "https://daoban.lol",
-        "https://daoban.mom"
+        "https://daoban.mom",
+        "https://daoban.live"
       ]
     },
     "sleepy": {
@@ -265,6 +258,14 @@
       "hosts": [
         "https://meowtv.ru",
         "https://flickystream.mov"
+      ]
+    },
+    "nexa": {
+      "name": "Nexa",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://nexa.mov"
       ]
     },
     "rivo": {
