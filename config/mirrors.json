@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2026-12-31T11:54:31.529Z",
+  "updatedAt": "2027-01-01T12:08:33.013Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,14 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "cinelite": {
-      "name": "CineLite",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://cinelite.st"
       ]
     },
     "vivarium": {
@@ -144,14 +136,12 @@
         "https://flystream.net"
       ]
     },
-    "spacedom": {
-      "name": "Spacedom",
+    "cinelite": {
+      "name": "CineLite",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://spacedom.live",
-        "https://grand.spacedom.vip",
-        "https://spacedom.vip"
+        "https://cinelite.st"
       ]
     },
     "bingebang": {
@@ -266,6 +256,16 @@
       "starred": false,
       "hosts": [
         "https://nexa.mov"
+      ]
+    },
+    "spacedom": {
+      "name": "Spacedom",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://spacedom.live",
+        "https://grand.spacedom.vip",
+        "https://spacedom.vip"
       ]
     },
     "rivo": {
@@ -443,6 +443,14 @@
       "starred": false,
       "hosts": [
         "https://7stream.dpdns.org"
+      ]
+    },
+    "watchly": {
+      "name": "Watchly",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://watchly.bz"
       ]
     },
     "kaizoku": {
@@ -739,6 +747,14 @@
         "https://fli.cx"
       ]
     },
+    "moovie": {
+      "name": "Moovie",
+      "section": "Dedicated-Server",
+      "starred": false,
+      "hosts": [
+        "https://moovie.fun"
+      ]
+    },
     "bikiniflix": {
       "name": "Bikiniflix",
       "section": "Dedicated-Server",
@@ -977,16 +993,6 @@
         "https://www4.fusionmovies.to"
       ]
     },
-    "1waves": {
-      "name": "1Waves",
-      "section": "Multi-Server",
-      "starred": false,
-      "hosts": [
-        "http://1waves.gd",
-        "http://1flow.st",
-        "https://www.1tube.org"
-      ]
-    },
     "anicine": {
       "name": "AniCine",
       "section": "Multi-Server",
@@ -1028,6 +1034,16 @@
       "starred": false,
       "hosts": [
         "https://fireflix4.pages.dev"
+      ]
+    },
+    "1waves": {
+      "name": "1Waves",
+      "section": "Multi-Server",
+      "starred": false,
+      "hosts": [
+        "http://1waves.gd",
+        "http://1flow.st",
+        "https://www.1tube.org"
       ]
     },
     "histream": {
