@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/fmhy/edit/main/docs/video.md",
-  "updatedAt": "2027-01-01T12:08:33.013Z",
+  "updatedAt": "2027-01-02T11:04:18.470Z",
   "sites": {
     "7": {
       "name": "7+",
@@ -8,16 +8,6 @@
       "starred": false,
       "hosts": [
         "https://7plus.com.au"
-      ]
-    },
-    "vivarium": {
-      "name": "Vivarium",
-      "section": "Stream Aggregators",
-      "starred": true,
-      "hosts": [
-        "https://vivarium.st",
-        "https://vivarium.cx",
-        "https://sinya.st"
       ]
     },
     "arrowtv": {
@@ -144,12 +134,14 @@
         "https://cinelite.st"
       ]
     },
-    "bingebang": {
-      "name": "BingeBang",
+    "vivarium": {
+      "name": "Vivarium",
       "section": "Stream Aggregators",
-      "starred": false,
+      "starred": true,
       "hosts": [
-        "https://bingebang.sx"
+        "https://vivarium.st",
+        "https://vivarium.cx",
+        "https://sinya.st"
       ]
     },
     "way2movies": {
@@ -266,6 +258,14 @@
         "https://spacedom.live",
         "https://grand.spacedom.vip",
         "https://spacedom.vip"
+      ]
+    },
+    "bingebang": {
+      "name": "BingeBang",
+      "section": "Stream Aggregators",
+      "starred": false,
+      "hosts": [
+        "https://bingebang.sx"
       ]
     },
     "rivo": {
@@ -752,7 +752,7 @@
       "section": "Dedicated-Server",
       "starred": false,
       "hosts": [
-        "https://moovie.fun"
+        "https://moovie.sbs"
       ]
     },
     "bikiniflix": {
